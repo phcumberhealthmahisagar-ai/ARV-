@@ -1,0 +1,20 @@
+{
+  "name": "rabies-dose-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first intradermal anti-rabies vaccine date planner for Android and web.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "android:prepare": "npx cap add android && npx cap sync android && node scripts/apply-android-icons.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.1",
+    "@capacitor/core": "6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.1",
+    "vite": "5.4.14"
+  }
+}

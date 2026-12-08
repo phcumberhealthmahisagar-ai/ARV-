@@ -1,0 +1,8 @@
+{
+  "appId": "in.rabiesdoseplanner.app",
+  "appName": "Rabies Dose Planner",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
